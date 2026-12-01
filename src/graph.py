@@ -31,3 +31,11 @@ def bfs(root, children, depth, skip):
                 graph[target] = []
                 queue.append((target, level + 1))
     return graph
+
+
+def transpose(graph):
+    result = {name: [] for name in graph}
+    for node, targets in graph.items():
+        for target in targets:
+            result[target].append(node)
+    return result

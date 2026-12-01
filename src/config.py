@@ -17,6 +17,7 @@ def options():
     p.add_argument("--ascii", action="store_true")
     p.add_argument("--depth", type=int, default=5)
     p.add_argument("--filter", default=None)
+    p.add_argument("--reverse", metavar="PACKAGE")
     a = p.parse_args()
     pattern = r"[A-Z]+" if a.test_repo else f"{PART}:{PART}"
     if not re.fullmatch(pattern, a.package):

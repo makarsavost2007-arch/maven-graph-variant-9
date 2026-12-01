@@ -1,7 +1,7 @@
 import sys
 from xml.etree.ElementTree import ParseError
 from config import options
-from graph import bfs, fixture
+from graph import bfs, fixture, transpose
 from repository import Maven
 
 
@@ -15,7 +15,13 @@ def analyze(a):
     else:
         root = a.package + ":" + a.version
         children = Maven(a.repo).children
-    return bfs(root, children, a.depth, a.filter)
+    graph = bfs(root, children, a.depth, a.filter)
+    if a.reverse:
+        index = transpose(data if a.test_repo else graph)
+        if a.reverse not in index:
+            raise ValueError(f"Нет пакета в графе: {a.reverse}")
+        return bfs(a.reverse, index.__getitem__, a.depth, a.filter)
+    return graph
 
 
 def main():
