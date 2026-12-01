@@ -3,6 +3,7 @@ from xml.etree.ElementTree import ParseError
 from config import options
 from graph import bfs, fixture, transpose
 from repository import Maven
+from render import ascii_tree, mermaid, svg
 
 
 def analyze(a):
@@ -27,8 +28,10 @@ def analyze(a):
 def main():
     a = options()
     graph = analyze(a)
-    for node, edges in graph.items():
-        print(node, "->", ", ".join(edges))
+    a.output.with_suffix(".mmd").write_text(mermaid(graph), encoding="utf-8")
+    a.output.write_text(svg(graph), encoding="utf-8")
+    if a.ascii:
+        print(ascii_tree(graph))
 
 
 if __name__ == "__main__":

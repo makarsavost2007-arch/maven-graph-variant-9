@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 289 289">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#405678"/></marker></defs>
+<path d="M80.0 160.0 L128.0 208.0" fill="none" stroke="#405678" marker-end="url(#arrow)"/>
+<path d="M83.0 144.0 L205.0 144.0" fill="none" stroke="#405678" marker-end="url(#arrow)"/>
+<path d="M144.0 208.0 L144.00000000000003 80.0" fill="none" stroke="#405678" marker-end="url(#arrow)"/>
+<path d="M208.0 128.0 L160.00000000000003 80.0" fill="none" stroke="#405678" marker-end="url(#arrow)"/>
+<path d="M128.00000000000003 80.0 L80.0 128.0" fill="none" stroke="#405678" marker-end="url(#arrow)"/>
+<rect x="45.0" y="128.0" width="38" height="32" rx="6" fill="#e1efff" stroke="#38547a"/>
+<text x="64.0" y="149.0" text-anchor="middle" font-family="monospace" font-size="12">A</text>
+<rect x="125.0" y="208.0" width="38" height="32" rx="6" fill="#e1efff" stroke="#38547a"/>
+<text x="144.0" y="229.0" text-anchor="middle" font-family="monospace" font-size="12">B</text>
+<rect x="205.0" y="128.0" width="38" height="32" rx="6" fill="#e1efff" stroke="#38547a"/>
+<text x="224.0" y="149.0" text-anchor="middle" font-family="monospace" font-size="12">C</text>
+<rect x="125.00000000000003" y="48.0" width="38" height="32" rx="6" fill="#e1efff" stroke="#38547a"/>
+<text x="144.00000000000003" y="69.0" text-anchor="middle" font-family="monospace" font-size="12">D</text>
+</svg>
