@@ -1,6 +1,8 @@
 from config import options
+from repository import Maven
 
 
 if __name__ == "__main__":
-    for key, value in vars(options()).items():
-        print(f"{key}={value}")
+    args = options()
+    print(*Maven(args.repo).children(args.package + ":" + args.version),
+          sep="\n")
